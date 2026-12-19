@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="sheet">
+    <header class="sheet-head">
+      <div>
+        <h1>Student Management System</h1>
+        <p class="tagline">Add, update and find the students in your class, all in one list.</p>
+      </div>
+      <p class="count" id="count">0 students</p>
+    </header>
+
+    <form id="student-form" class="entry">
+      <input type="text" id="name" placeholder="Full name" aria-label="Full name" required>
+      <input type="number" id="age" placeholder="Age" aria-label="Age" min="3" max="100" required>
+      <input type="text" id="course" placeholder="Course" aria-label="Course" required>
+      <button type="submit" id="submit-btn">Add Student</button>
+      <button type="button" id="cancel-btn" class="cancel-btn hidden">Cancel</button>
+    </form>
+
+    <input type="text" id="search" placeholder="Search by name..." aria-label="Search students by name">
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="student-list"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
